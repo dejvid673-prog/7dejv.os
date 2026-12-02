@@ -9,3 +9,6 @@
 8. Nie uruchamiaj starszych instrukcji makiety ani dawnych skilli jako globalnych. Weryfikuj runtime, licencję i potrzebę. [Procedury na żądanie](procedures/README.md).
 9. Duże etapy zatwierdza użytkownik; drobne kroki w zakresie zatwierdzonego etapu samodzielnie. Trzy nieskuteczne próby -> zmiana podejścia/bloker.
 10. Przy zmianie Git najpierw sprawdź stan i SHA, chroń cudzą pracę. Nie resetuj historii ani innych repozytoriów bez odrębnego upoważnienia.
+
+11. Aktywny model ról to wyłącznie agents/OPERATING_MODEL.md. Dawny agents/registry.json, stare profile w agents/, DALSZE_DZIALANIA.md, PROJECT_VISION.md, README_A.md, README_B.md, SOURCE_INDEX.md, AUDIT_REPORT.md i instrukcje makiety są historyczne dla obecnego centrum. Nie inicjują żadnych harmonogramów ani zadań.
+12. Jeśli plan lub narzędzie nie spełnia bramki, najpierw popraw konkretny brak. Utrzymuj jeden aktywny rejestr zadań i dowodów, nie duplikuj planu. 

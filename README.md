@@ -9,3 +9,5 @@ Aktualizacja: 2026-12-02. Jeden punkt wejścia do bieżących prac.
 Czytaj tylko potrzebne pliki. To repo zarządza planem; nie jest miejscem na kopie danych, aplikacji ani pełnych bibliotek skilli.
 Repozytorium jest publiczne według ostatniej weryfikacji. Nie umieszczać sekretów, prywatnych danych firmowych ani pełnych logów. 
 Starsze materiały makiety w katalogach mockup, stages, runs, workflows oraz dawnych dokumentach pozostają historyczne. Ich instrukcje nie obowiązują centrum operacyjnego. Historia wcześniejszego planu: [centrum-operacyjne/README.md](centrum-operacyjne/README.md).
+
+Audyt bieżącej struktury: [2026-12-02](audits/2026-12-02-plan-review.md). Dawne pliki operacyjne są nieaktywne dla obecnego centrum; patrz AGENTS.md. Zmiany i historia zachowane w Git.
