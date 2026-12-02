@@ -1,5 +1,5 @@
 # R-01 — kontrolowany reset GitHub
-Status PLANNED. Cel: uporządkować aktywne źródła bez utraty historii. Aktualne upoważnienie tylko do planu w 7dejv.os. O = obowiązkowe, W = warunkowe.
+Status REVIEW po R00. Cel: uporządkować aktywne źródła bez utraty historii. Zatwierdzono odczyt R00.1–R00.3, bez mutacji innych repozytoriów i bez kopii/instalacji do odrębnej zgody. O = obowiązkowe, W = warunkowe.
 | ID | Zadanie | Narzędzia / rola | Kryterium |
 |---|---|---|---|
 | R00.1 O | Spis repo, gałęzi, tagów, PR, Issues, releases, LFS, workflow, zależności i widoczności | GitHub API, git ls-remote / KNOWLEDGE | pełna paginacja, jawne niedostępne dane |
@@ -14,3 +14,5 @@ Status PLANNED. Cel: uporządkować aktywne źródła bez utraty historii. Aktua
 | R03.3 W | Usuwanie wyłącznie wskazanych repo po restore i zgodzie | GitHub UI/gh jeśli uprawnione / CORE | brak nieodwracalnego działania bez zgody; preferuj archiwizację |
 | R04.1 O | Odbiór struktury i spójności źródeł, aktualizacja planu | manifest, test linków / AUDITOR | brak konfliktu aktywnych instrukcji; dowody |
 Bramki: zgoda na odczyt poza obecnym zakresem; backup + restore przed destrukcją; osobna lista zatwierdzonych mutacji. Nie wykonywać masowego resetu tylko dla porządku.
+
+Aktualny dowód: [audyt R00](../audits/2026-12-02-R00-zero-audit.md). Szczegółowa instrukcja następnego pakietu: [runbook R01](R-01-backup-runbook.md). Zakończenie odczytu nie oznacza zakończenia pełnego audytu administracyjnego ani gotowości do destrukcji.

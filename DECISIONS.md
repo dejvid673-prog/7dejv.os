@@ -12,3 +12,7 @@
 | DEC-09 | PROPOSED | Tydzień jako cel pilotażu, nie gwarancja ukończenia; w razie blokad zakres ograniczyć. |
 | DEC-10 | ADOPTED_PLAN | W aktualnym repo zachować kod makiety i historię, nie traktować jej instrukcji jako aktywnych. |
 Przy zmianie ustalenia dopisać nowy ID z odwołaniem do zastąpionego. Nie duplikować decyzji w projektach.
+
+| DEC-11 | ACCEPTED | R00.1–R00.3 zatwierdzone: odczyt repozytoriów i środowiska, plan kopii oraz zapis wyników wyłącznie w centrum; bez usuwania danych. Doprecyzowanie DEC-04: odczyt innych repo dozwolony, mutacje poza centrum niezatwierdzone. |
+| DEC-12 | ADOPTED_PLAN | Kopia Git (mirror i LFS) nie jest pełną kopią GitHub. Metadane, załączniki, submoduły, ustawienia i lokalna praca wymagają osobnego zakresu oraz prób odtworzenia. |
+| DEC-13 | PROPOSED | Dwie odrębne jednostki lokalne jako kopie, po ustaleniu lokalizacji i ochrony; dodatkowa kopia odłączona lub poza urządzeniem tylko po uzgodnieniu. Brak zgody na zmianę widoczności i reset. |

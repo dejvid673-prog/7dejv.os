@@ -1,14 +1,9 @@
-# Następne zadanie — R00.1
-Stan: GOTOWE DO PRZEDSTAWIENIA / wykonanie poza repo wymaga zatwierdzenia.
-Obecne polecenie obejmuje wyłącznie przygotowanie i audyt planu w 7dejv.os. Nie modyfikuj innych repozytoriów ani konfiguracji.
-Następny etap: inwentaryzacja odczytowa GitHuba i dostępów administracyjnych, bez resetu.
-Wejścia: [R-01](projects/R-01-reset.md), [narzędzia](tools/README.md), [procedura pracy](procedures/README.md).
-Kroki: R00.1 aktualny spis repo, widoczność, gałęzie, tagi, PR, Issues, LFS, releasy, ustawienia/integracje; R00.2 dostęp do Git/gh i autoryzacji bez ujawniania sekretów; R00.3 wybór prywatnego miejsca backupu i procedury restore. Równolegle tylko plan pomiaru F-02 przed zmianami.
-Wyjście: manifest prywatny, raport zakresu i luk, plan kopii/odtworzenia, decyzja o dalszej pracy. 
-Nie wykonywać: delete/rename/archive, force push, instalacje, dezaktywacja skilli, zmiana widoczności. Dopiero po audycie dostępu i zatwierdzeniu następnego etapu.
-
-## Kryteria zakończenia następnego pakietu
-- R00.1: wszystkie dostępne repo objęte spisem, odnotowane zakresy paginacji, refy, otwarte PR i obiekty nieobjęte eksportem. Nie utożsamiać rozmiaru repo z zawartością ani pustej main z pustym repo.
-- R00.2: potwierdzone dostępne narzędzia i uprawnienia do odczytu; sprawdzenie uprawnień administracyjnych bez próbnej mutacji. Nie wyświetlać poświadczeń i nie instalować gh bez ustalenia dysku.
-- R00.3: propozycja lokalizacji prywatnego backupu, zajętości i metody przywracania; jeśli nie ma dostępu do lokalnego środowiska, jawny BLOCKED i gotowa specyfikacja dla operatora.
-- Odbiór pakietu: raport dostępów i manifest, ryzyka utraty i plan kopii, następny etap do zatwierdzenia. Żadnego kasowania, rename ani archiwizacji.
+# Następne zadanie — R01.1–R01.2
+Stan: READY_FOR_APPROVAL dla bezpiecznego backupu po potwierdzeniu chronionego miejsca. HOLD dla resetu. Zgoda R00 obejmowała odczyt i plan, nie wykonanie kopii.
+Wejścia: [audyt R00](audits/2026-12-02-R00-zero-audit.md), [plan R-01](projects/R-01-reset.md), [runbook backupu](projects/R-01-backup-runbook.md), prywatny manifest przekazany poza repo.
+1. Potwierdzić docelowe miejsca na dwóch fizycznych jednostkach, wolną przestrzeń, ochronę danych i uprawnienia. Jeśli ochronę trudno potwierdzić, nie pobierać prywatnych danych do niechronionego miejsca.
+2. Uzgodnić zakres R01.1: pilot na małym repo, następnie pozostałe po kontroli pilota; pełne refy, Git mirror, LFS, submoduły i metadane. Nie instalować gh bez zgody na dysk; Git i LFS wystarczą do rozpoczęcia warstwy Git. Jeśli dostęp administracyjny/eksport metadanych wymaga gh, przygotować osobną decyzję.
+3. R01.2: SHA-256, git fsck, porównanie refów i próbne odtworzenie w izolacji; zweryfikować kopie LFS i metadanych. Druga kopia niezależnie sprawdzona.
+4. Odświeżyć statusy i podsumować obiekty nieobjęte kopią; nie deklarować pełnego backupu przy brakach. R02.2/T00/T05 pomiar bazowy przed jakimkolwiek wycofywaniem skilli.
+Nie wykonywać: delete/rename/archive, force push, zmiana widoczności, dezaktywacja skilli, reset, instalacja bez ustalonego dysku. Nie przenosić prywatnego manifestu ani surowych danych do publicznego repo.
+Kryterium odbioru: zatwierdzona lokalizacja, kompletność zakresu wg runbooka, dowody z kopii i odtworzenia, jawne luki, decyzja o następnym etapie. Jeżeli nie da się zabezpieczyć wszystkich istotnych obiektów, HOLD dla destrukcji.
