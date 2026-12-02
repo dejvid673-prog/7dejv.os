@@ -13,7 +13,7 @@ Nie jest listą potwierdzonych instalacji. Weryfikację aktualności i wersji wy
 | Hermes, Codex, lokalne modele | wykonanie zadań | wersje, discovery, telemetria i dostęp do audytu |
 | Firecrawl / web | publiczne źródła | dobrać do zadania i mierzyć wynik |
 | Undermind / bazy naukowe | literatura | sprawdzić źródła, dostęp i DOI |
-| Allegro, ERLI, PrestaShop API | odczyt i integracje commerce | oficjalne docs + sandbox; write dopiero po zgodzie |
+| Allegro, ERLI i WordPress API | odczyt i integracje commerce | oficjalne docs + sandbox; write dopiero po zgodzie |
 ## Rejestr docelowy
 tool_id, runtime, task, owner, version, source, permissions, availability, token_overhead, tested_at, evidence, fallback, review_due. Brak danych unknown; rejestr aktualizować po zmianie wersji lub błędzie. Nie powielać wtyczek. [Projekt C-02](../projects/C-02-tools-mcp.md).
 

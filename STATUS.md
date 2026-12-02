@@ -9,14 +9,14 @@ Aktualizacja: 2026-12-02. Źródło statusu: dowody, nie deklaracje.
 | C-02 | PLANNED | katalog kandydatów; brak testu runtime |
 | A-01 | PLANNED | model ról; brak testu instalacji |
 | B-01 | PLANNED | brak audytu danych |
-| B-02 | PLANNED | brak testu wdrożenia sklepu |
+| B-02 | PLANNED | WordPress jest bieżącym kierunkiem; publiczny widok i wdrożenie nieodebrane |
 | B-03 | PLANNED | brak walidacji atlasu |
 | B-04 | PLANNED | brak audytu operacji |
-| C-01 | HOLD | niski priorytet, brak zgody na rozszerzenie |
+| C-01 | PLANNED | pilotaż Allegro w odczycie; zapis produkcyjny i rozszerzenie nadal HOLD |
 Statusy zadań: PLANNED / READY / RUNNING / BLOCKED / REVIEW / DONE / SKIPPED. Każdy DONE ma evidence_ref i kryteria; SKIPPED ma uzasadnienie. Nie wpisywać danych prywatnych.
 
 ## Rejestr wykonania zadań (tylko zmiany)
-Domyślnie wszystkie zadania w planach są PLANNED, C-01 pozostaje HOLD. Wykonanie aktualizuje jeden wiersz per ID; poprzednie wersje w Git. Nie oznaczaj całego projektu DONE po ukończeniu dokumentacji.
+Domyślnie zadania w planach są PLANNED; C-01 HOLD dotyczy zapisu produkcyjnego i rozszerzeń. Wykonanie aktualizuje jeden wiersz per ID; poprzednie wersje w Git. Nie oznaczaj całego projektu DONE po ukończeniu dokumentacji.
 | ID zadania | Stan | Właściciel | Dowód/ref | Wynik / blokada / następny krok |
 |---|---|---|---|---|
 | PLAN-INIT | DONE | CORE | 94e5d2a378efdf9aad50c82e7bab29866fb00d72 | plan 10 projektów i 126 zadań; statyczna weryfikacja |
@@ -27,5 +27,6 @@ Domyślnie wszystkie zadania w planach są PLANNED, C-01 pozostaje HOLD. Wykonan
 | R01.2 | DONE | CORE (samoocena techniczna) | [raport R01](audits/2026-12-02-R01-backup-restore.md) | 21/21 odtworzeń z każdej kopii, 1124 pliki i 656 katalogów zgodne; zakres lokalnego Git, nie pełne odtworzenie usługi GitHub |
 | R02.1 | READY | CORE | [następny pakiet](NEXT_TASK.md) | klasyfikacja źródeł i propozycja archiwizacji bez zmian |
 | R02.2 | READY | DEVELOPER | [następny pakiet](NEXT_TASK.md) | odczytowy baseline i ocena telemetry przed zmianami skilli/MCP |
+| PLAN-JARVIS | DONE | Jarvis | [kolejka i dziennik](jarvis/README.md) | struktura i aktualizacja priorytetów; bez zmian wdrożeniowych |
 ## Utrzymanie
 Przed wznowieniem czytaj ten rejestr oraz NEXT_TASK. W stanie BLOCKED wpisz konkretną przyczynę i niezależny krok. Dowody prywatne pozostają poza tym publicznym repo; odnośnik tylko jeżeli nie ujawnia informacji wrażliwych.

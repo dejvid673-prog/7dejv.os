@@ -6,6 +6,7 @@ Aktualizacja: 2026-12-02. Jeden punkt wejścia do bieżących prac.
 4. [STATUS.md](STATUS.md) — stan projektów i dowody.
 5. [DECISIONS.md](DECISIONS.md) — decyzje i zakres upoważnienia.
 6. [Projekty](projects/README.md), [narzędzia](tools/README.md), [procedury](procedures/README.md), [role](agents/OPERATING_MODEL.md), [benchmarki](benchmarks/README.md), [audyty](audits/README.md).
+7. [Jarvis: kolejka, checklisty i dziennik](jarvis/README.md).
 Czytaj tylko potrzebne pliki. To repo zarządza planem; nie jest miejscem na kopie danych, aplikacji ani pełnych bibliotek skilli.
 Repozytorium jest publiczne według ostatniej weryfikacji. Nie umieszczać sekretów, prywatnych danych firmowych ani pełnych logów. 
 Starsze materiały makiety w katalogach mockup, stages, runs, workflows oraz dawnych dokumentach pozostają historyczne. Ich instrukcje nie obowiązują centrum operacyjnego. Historia wcześniejszego planu: [centrum-operacyjne/README.md](centrum-operacyjne/README.md).

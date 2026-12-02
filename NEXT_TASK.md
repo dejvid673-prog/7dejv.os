@@ -1,5 +1,6 @@
 # Następne zadanie — R02.1 + R02.2 / F-02 baseline
 Stan READY_FOR_APPROVAL. R01: dwie kopie 21/21 Git zweryfikowane, pełne odtworzenie usługi GitHub niepotwierdzone. HOLD dla destrukcji i zmian konfiguracji.
+Kolejka wykonawcza: [10 kroków Jarvisa](jarvis/PLAN-10.md). Ten plik nadal jest jedynym punktem wejścia do aktywnego pakietu; bieżąca aktualizacja dokumentacji nie zmienia decyzji o uruchomieniu R02/T05.
 Wejścia: [R01 raport](audits/2026-12-02-R01-backup-restore.md), [R-01](projects/R-01-reset.md), [F-02](centrum-operacyjne/F-02-tokeny.md), [C-02](projects/C-02-tools-mcp.md).
 1. R02.1: wykorzystać manifest R00/R01 i istniejące kopie; opracować mapę aktywne / archiwum / odzyskać na żądanie z właścicielami, zależnościami i wyjątkami. Bez kasowania, rename, archiwizacji, przenoszenia lub zmian widoczności. Zidentyfikować źródła prawdy i nieczytane lokalne zmiany.
 2. R02.2/T00: odczyt runtime, wersji Hermes/Codex i dostępnej telemetrii; spis skilli/MCP/konfiguracji bez sekretów. Ocenić co rzeczywiście ładowane, a co jest jedynie plikiem.
