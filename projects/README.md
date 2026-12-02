@@ -1,0 +1,2 @@
+# Projekty
+Jedyny indeks projektów: [MASTER_PLAN](../MASTER_PLAN.md). Szczegółowe plany F-01/F-02 zachowane w centrum-operacyjne, aby nie dublować treści. Pozostałe plany tutaj. O = obowiązkowy po uruchomieniu projektu, W = warunkowy. Narzędzia są kandydatami; role oznaczają odpowiedzialność, nie działający runtime. Każdy etap zaczyna się od audytu stanu i kończy dowodem. Zadania nie są zleceniami wykonawczymi bez zakresu i zatwierdzenia. [Role](../agents/OPERATING_MODEL.md), [procedury](../procedures/README.md).

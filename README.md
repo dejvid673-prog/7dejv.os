@@ -1,43 +1,11 @@
-# 7DEJV.OS — Centrum operacyjne
-
-**Aktualny plan od 2 grudnia 2026 r.: [Centrum operacyjne](centrum-operacyjne/README.md).** To bieżący punkt wejścia do koordynacji. Poniższe materiały dotyczą wcześniejszego projektu makiety i pozostają zachowane; ich instrukcje stosować wyłącznie w zakresie tego projektu. Repozytorium jest publiczne — nie zapisywać tu prywatnych danych firmowych ani pełnych rozmów.
-
----
-
-# 7DEJV.os — baza materiałów projektu
-
-To repozytorium jest wspólną bazą wiedzy dla dwóch rozmów ChatGPT pracujących nad projektem **7DEJV.os**.
-
-## Cel
-
-Repo zawiera wyselekcjonowane materiały, indeks źródeł, role agentów, skille, workflow, zasady współpracy i wytyczne etapów. Nie jest jeszcze repozytorium kodu produkcyjnego.
-
-## Współpraca dwóch czatów
-
-- **CHAT-A** zapisuje `README_A.md` i czyta `README_B.md`.
-- **CHAT-B** zapisuje `README_B.md` i czyta `README_A.md`.
-- Oba czaty czytają `PROJECT_VISION.md`, `SOURCE_INDEX.md` oraz katalog aktualnego etapu.
-- Przed pracą każdy czat sprawdza plik drugiego czatu.
-- Po pracy aktualizuje własny plik przekazania.
-- Nie edytować pliku komunikacyjnego drugiego czatu.
-
-## Kolejność użycia
-
-1. `PROJECT_VISION.md`
-2. `README_A.md` i `README_B.md`
-3. `stages/stage-01-mockup/README.md`
-4. `stages/stage-01-mockup/SCOPE.md`
-5. `stages/stage-01-mockup/AGENTS.md`
-6. `stages/stage-01-mockup/SKILLS.md`
-7. `stages/stage-01-mockup/ACCEPTANCE.md`
-8. materiały wskazane w `SOURCE_INDEX.md`
-
-## Aktualny etap
-
-**Etap 1: interaktywna makieta backoffice.**
-
-Prompt wykonawczy użytkownik wkleja bezpośrednio do rozmowy ChatGPT. Repo zapewnia kontekst, źródła i zasady pracy, ale nie zastępuje promptu.
-
-## Zasada nadrzędna
-
-Na etapie 1 budujemy makietę i nawigację. Nie budujemy backendu, realnych integracji ani automatyzacji agentów.
+# 7DEJV.OS — centrum operacyjne
+Aktualizacja: 2026-12-02. Jeden punkt wejścia do bieżących prac.
+1. [AGENTS.md](AGENTS.md) — krótkie zasady.
+2. [NEXT_TASK.md](NEXT_TASK.md) — jedno następne zadanie.
+3. [MASTER_PLAN.md](MASTER_PLAN.md) — cały plan i zależności.
+4. [STATUS.md](STATUS.md) — stan projektów i dowody.
+5. [DECISIONS.md](DECISIONS.md) — decyzje i zakres upoważnienia.
+6. [Projekty](projects/README.md), [narzędzia](tools/README.md), [procedury](procedures/README.md), [role](agents/OPERATING_MODEL.md), [benchmarki](benchmarks/README.md), [audyty](audits/README.md).
+Czytaj tylko potrzebne pliki. To repo zarządza planem; nie jest miejscem na kopie danych, aplikacji ani pełnych bibliotek skilli.
+Repozytorium jest publiczne według ostatniej weryfikacji. Nie umieszczać sekretów, prywatnych danych firmowych ani pełnych logów. 
+Starsze materiały makiety w katalogach mockup, stages, runs, workflows oraz dawnych dokumentach pozostają historyczne. Ich instrukcje nie obowiązują centrum operacyjnego. Historia wcześniejszego planu: [centrum-operacyjne/README.md](centrum-operacyjne/README.md).
