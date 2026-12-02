@@ -14,5 +14,7 @@
 | DEC-11 | ACCEPTED | R00.1–R00.3 zatwierdzone: odczyt repozytoriów i środowiska, plan kopii oraz zapis wyników wyłącznie w centrum; bez usuwania danych. Doprecyzowanie DEC-04: odczyt innych repo dozwolony, mutacje poza centrum niezatwierdzone. |
 | DEC-12 | ADOPTED_PLAN | Kopia Git (mirror i LFS) nie jest pełną kopią GitHub. Metadane, załączniki, submoduły, ustawienia i lokalna praca wymagają osobnego zakresu oraz prób odtworzenia. |
 | DEC-13 | PROPOSED | Dwie odrębne jednostki lokalne jako kopie, po ustaleniu lokalizacji i ochrony; dodatkowa kopia odłączona lub poza urządzeniem tylko po uzgodnieniu. Brak zgody na zmianę widoczności i reset. |
+| DEC-14 | ACCEPTED | R01.1–R01.2 zatwierdzone: dwie kopie lokalne i testy odtworzenia; bez usuwania danych, zmian konfiguracji i mutacji innych repo. Lokalizacje zapisane prywatnie. |
+| DEC-15 | ADOPTED_SAFETY | Snapshot Git i dostępne metadane zweryfikowane; nie jest to dowód pełnego odtworzenia usługi GitHub. HOLD dla destrukcji przy nierozliczonych lukach oraz do odrębnej zgody. |
 
 Przy zmianie ustalenia dopisać nowy ID z odwołaniem do zastąpionego. Nie duplikować decyzji w projektach.

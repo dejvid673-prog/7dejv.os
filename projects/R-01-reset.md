@@ -1,5 +1,5 @@
 # R-01 — kontrolowany reset GitHub
-Status REVIEW po R00. Cel: uporządkować aktywne źródła bez utraty historii. Zatwierdzono odczyt R00.1–R00.3, bez mutacji innych repozytoriów i bez kopii/instalacji do odrębnej zgody. O = obowiązkowe, W = warunkowe.
+Status REVIEW po R01. Cel: uporządkować aktywne źródła bez utraty historii. R00 i R01 zatwierdzone i wykonane w dostępnym zakresie. Git i lokalne odtworzenie PASS, pozostałe luki udokumentowane. Bez mutacji innych repo, instalacji i destrukcji. O = obowiązkowe, W = warunkowe.
 | ID | Zadanie | Narzędzia / rola | Kryterium |
 |---|---|---|---|
 | R00.1 O | Spis repo, gałęzi, tagów, PR, Issues, releases, LFS, workflow, zależności i widoczności | GitHub API, git ls-remote / KNOWLEDGE | pełna paginacja, jawne niedostępne dane |
@@ -15,4 +15,4 @@ Status REVIEW po R00. Cel: uporządkować aktywne źródła bez utraty historii.
 | R04.1 O | Odbiór struktury i spójności źródeł, aktualizacja planu | manifest, test linków / AUDITOR | brak konfliktu aktywnych instrukcji; dowody |
 Bramki: zgoda na odczyt poza obecnym zakresem; backup + restore przed destrukcją; osobna lista zatwierdzonych mutacji. Nie wykonywać masowego resetu tylko dla porządku.
 
-Aktualny dowód: [audyt R00](../audits/2026-12-02-R00-zero-audit.md). Szczegółowa instrukcja następnego pakietu: [runbook R01](R-01-backup-runbook.md). Zakończenie odczytu nie oznacza zakończenia pełnego audytu administracyjnego ani gotowości do destrukcji.
+Dowody: [audyt R00](../audits/2026-12-02-R00-zero-audit.md), [raport R01](../audits/2026-12-02-R01-backup-restore.md), [runbook R01](R-01-backup-runbook.md). Kolejny pakiet: [NEXT_TASK](../NEXT_TASK.md). Nie uznawać lokalnego restore za dowód gotowości do destrukcji.

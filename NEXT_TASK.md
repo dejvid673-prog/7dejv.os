@@ -1,9 +1,9 @@
-# Następne zadanie — R01.1–R01.2
-Stan: READY_FOR_APPROVAL dla bezpiecznego backupu po potwierdzeniu chronionego miejsca. HOLD dla resetu. Zgoda R00 obejmowała odczyt i plan, nie wykonanie kopii.
-Wejścia: [audyt R00](audits/2026-12-02-R00-zero-audit.md), [plan R-01](projects/R-01-reset.md), [runbook backupu](projects/R-01-backup-runbook.md), prywatny manifest przekazany poza repo.
-1. Potwierdzić docelowe miejsca na dwóch fizycznych jednostkach, wolną przestrzeń, ochronę danych i uprawnienia. Jeśli ochronę trudno potwierdzić, nie pobierać prywatnych danych do niechronionego miejsca.
-2. Uzgodnić zakres R01.1: pilot na małym repo, następnie pozostałe po kontroli pilota; pełne refy, Git mirror, LFS, submoduły i metadane. Nie instalować gh bez zgody na dysk; Git i LFS wystarczą do rozpoczęcia warstwy Git. Jeśli dostęp administracyjny/eksport metadanych wymaga gh, przygotować osobną decyzję.
-3. R01.2: SHA-256, git fsck, porównanie refów i próbne odtworzenie w izolacji; zweryfikować kopie LFS i metadanych. Druga kopia niezależnie sprawdzona.
-4. Odświeżyć statusy i podsumować obiekty nieobjęte kopią; nie deklarować pełnego backupu przy brakach. R02.2/T00/T05 pomiar bazowy przed jakimkolwiek wycofywaniem skilli.
-Nie wykonywać: delete/rename/archive, force push, zmiana widoczności, dezaktywacja skilli, reset, instalacja bez ustalonego dysku. Nie przenosić prywatnego manifestu ani surowych danych do publicznego repo.
-Kryterium odbioru: zatwierdzona lokalizacja, kompletność zakresu wg runbooka, dowody z kopii i odtworzenia, jawne luki, decyzja o następnym etapie. Jeżeli nie da się zabezpieczyć wszystkich istotnych obiektów, HOLD dla destrukcji.
+# Następne zadanie — R02.1 + R02.2 / F-02 baseline
+Stan READY_FOR_APPROVAL. R01: dwie kopie 21/21 Git zweryfikowane, pełne odtworzenie usługi GitHub niepotwierdzone. HOLD dla destrukcji i zmian konfiguracji.
+Wejścia: [R01 raport](audits/2026-12-02-R01-backup-restore.md), [R-01](projects/R-01-reset.md), [F-02](centrum-operacyjne/F-02-tokeny.md), [C-02](projects/C-02-tools-mcp.md).
+1. R02.1: wykorzystać manifest R00/R01 i istniejące kopie; opracować mapę aktywne / archiwum / odzyskać na żądanie z właścicielami, zależnościami i wyjątkami. Bez kasowania, rename, archiwizacji, przenoszenia lub zmian widoczności. Zidentyfikować źródła prawdy i nieczytane lokalne zmiany.
+2. R02.2/T00: odczyt runtime, wersji Hermes/Codex i dostępnej telemetrii; spis skilli/MCP/konfiguracji bez sekretów. Ocenić co rzeczywiście ładowane, a co jest jedynie plikiem.
+3. T05: przygotować reprezentatywne zadania i metodę baseline, wykonać pomiary tylko jeśli dostępne i bez dodatkowych niezatwierdzonych kosztów. Oddzielić usage dostawcy, cache i szacunki; brak telemetry = UNKNOWN. Wstrzymać zmiany do pomiaru.
+4. Ustalić luki backupu i ich ważność: wiki, branch protection, rulesets prywatne, ustawienia/integracje, Actions, lokalne zmiany. Przed ewentualnym resetem ponownie potwierdzić snapshot i zgodę.
+Wyjście: mapa repo i źródeł, raport baseline i dostępności, kolejność optymalizacji, uaktualnione centrum.
+Zakaz: nie usuwaj danych, nie dezaktywuj skilli, nie instaluj i nie zmieniaj runtime, nie wykonuj produkcyjnych zapisów. Zmiany tylko w dokumentach centrum. Nie deklaruj mierzalnych oszczędności bez danych. Osobna zgoda na kolejny etap.
