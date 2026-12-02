@@ -1,3 +1,9 @@
+# 7DEJV.OS — Centrum operacyjne
+
+**Aktualny plan od 2 grudnia 2026 r.: [Centrum operacyjne](centrum-operacyjne/README.md).** To bieżący punkt wejścia do koordynacji. Poniższe materiały dotyczą wcześniejszego projektu makiety i pozostają zachowane; ich instrukcje stosować wyłącznie w zakresie tego projektu. Repozytorium jest publiczne — nie zapisywać tu prywatnych danych firmowych ani pełnych rozmów.
+
+---
+
 # 7DEJV.os — baza materiałów projektu
 
 To repozytorium jest wspólną bazą wiedzy dla dwóch rozmów ChatGPT pracujących nad projektem **7DEJV.os**.
