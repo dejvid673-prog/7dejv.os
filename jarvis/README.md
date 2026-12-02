@@ -1,6 +1,6 @@
 # Jarvis — pilnowanie prac 7DEJV
 
-Start: [10 najbliższych kroków i checklisty](PLAN-10.md) · [Dziennik zmian](DZIENNIK.md).
+Start: [10 najbliższych kroków i checklisty](PLAN-10.md) · [Dziennik zmian](DZIENNIK.md) · [Benchmark sazana: wstrzymany](BENCHMARK-ATLAS-SAZAN.md).
 Źródła prawdy: [NEXT_TASK](../NEXT_TASK.md), [STATUS](../STATUS.md), [DECISIONS](../DECISIONS.md), [MASTER_PLAN](../MASTER_PLAN.md).
 
 - Tu zapisuję kolejność, warunki odbioru i publiczne odsyłacze do dowodów. Statusy właściwych etapów należą do STATUS; nie kopiuję kompletnych wykazów z innych plików.
