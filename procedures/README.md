@@ -7,7 +7,7 @@ To krótkie procedury koordynatora, nie automatycznie zainstalowane skille ChatG
 | AUDIT | przed/po zmianie | źródło i wersja, porównaj wymagania z artefaktami, test negatywny, wynik PASS/HOLD z dowodem |
 | RESEARCH | niepewne/aktualne | pytanie, źródła oficjalne/recenzowane, daty i wersje, ocena sprzeczności, decyzja i luki |
 | KNOWLEDGE | dane | manifest, uprawnienia, hash/rewizja, ekstrakcja, klasyfikacja, provenance, walidacja, indeks |
-| TOKEN | praca AI | baseline, ograniczenie kontekstu/narzędzi, A/B, koszt i jakość, revert regresji |
+| [TOKEN](CONTEXT-AND-USAGE.md) | praca AI | baseline, ograniczenie kontekstu/narzędzi, A/B, koszt i jakość, revert regresji |
 | TOOLS | wybór/delegowanie | istniejące narzędzie -> CLI/API -> MCP gdy potrzebny; dostęp, minimalne uprawnienia, test |
 ## Kontrakt handoff
 task_id, owner, scope, inputs (identyfikatory i rewizje), output_ref, changes, tests/evidence, status, risks, next_task, budget/usage jeśli dostępne. Nie przekazuj całej historii. Przy braku dostępu zgłoś BLOCKED i niezależne zadania.

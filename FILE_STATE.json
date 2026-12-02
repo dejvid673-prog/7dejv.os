@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "scope": "tracked_paths_this_repo_only",
+  "state_revision_instruction": "Resolve file blob SHA from the current target branch tree. Compare against the SHA from the previous work record; do not infer content freshness from folder or copy timestamps. This index inventories entry points, not all files or run status.",
+  "states": [
+    "active",
+    "reference",
+    "historical",
+    "draft"
+  ],
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "kind": "instruction",
+      "state": "active",
+      "owner": "CORE",
+      "revision_lookup": "git_blob_sha_at_target_ref",
+      "reread_on": [
+        "blob",
+        "permissions",
+        "acceptance_scope"
+      ]
+    },
+    {
+      "path": "NEXT_TASK.md",
+      "kind": "queue",
+      "state": "active",
+      "owner": "CORE",
+      "revision_lookup": "git_blob_sha_at_target_ref",
+      "reread_on": [
+        "blob",
+        "dependency",
+        "approval"
+      ]
+    },
+    {
+      "path": "STATUS.md",
+      "kind": "execution_status",
+      "state": "active",
+      "owner": "CORE",
+      "revision_lookup": "git_blob_sha_at_target_ref",
+      "reread_on": [
+        "blob",
+        "material_evidence"
+      ]
+    },
+    {
+      "path": "DECISIONS.md",
+      "kind": "decision_log",
+      "state": "active",
+      "owner": "CORE",
+      "revision_lookup": "git_blob_sha_at_target_ref",
+      "reread_on": [
+        "blob",
+        "approval"
+      ]
+    },
+    {
+      "path": "FILE_STATE.json",
+      "kind": "file_index",
+      "state": "draft",
+      "owner": "CORE",
+      "revision_lookup": "git_blob_sha_at_target_ref",
+      "reread_on": [
+        "blob",
+        "scope"
+      ]
+    },
+    {
+      "path": "procedures/CONTEXT-AND-USAGE.md",
+      "kind": "procedure",
+      "state": "draft",
+      "owner": "CORE",
+      "revision_lookup": "git_blob_sha_at_target_ref",
+      "reread_on": [
+        "blob",
+        "runtime",
+        "tools",
+        "permissions"
+      ]
+    },
+    {
+      "path": "jarvis/PLAN-10.md",
+      "kind": "delivery_queue",
+      "state": "active",
+      "owner": "Jarvis",
+      "revision_lookup": "git_blob_sha_at_target_ref",
+      "reread_on": [
+        "blob",
+        "dependency",
+        "approval"
+      ]
+    },
+    {
+      "path": "jarvis/AUDYT-SKILLI-AGENTOW-2026-12-02.md",
+      "kind": "evidence",
+      "state": "reference",
+      "owner": "Jarvis",
+      "revision_lookup": "git_blob_sha_at_target_ref",
+      "reread_on": [
+        "blob",
+        "source_ref",
+        "runtime",
+        "material_evidence"
+      ]
+    },
+    {
+      "path": "agents/OPERATING_MODEL.md",
+      "kind": "role_model",
+      "state": "active",
+      "owner": "CORE",
+      "revision_lookup": "git_blob_sha_at_target_ref",
+      "reread_on": [
+        "blob",
+        "runtime",
+        "permissions"
+      ]
+    },
+    {
+      "path": "agents/registry.json",
+      "kind": "legacy_model",
+      "state": "historical",
+      "owner": "CORE",
+      "revision_lookup": "git_blob_sha_at_target_ref",
+      "reread_on": [
+        "explicit_historical_task"
+      ]
+    }
+  ],
+  "reference_repositories": [
+    {
+      "repository": "dejvid673-prog/7dejv-agent-os",
+      "kind": "canonical_skill_catalog",
+      "verified_refs": {
+        "main": "62916b6d4385e1b131cb5b5ebc33f07963095c08",
+        "draft_pr18": "dda022312ac82996fbc51e2a0ea8612cf34ce19a",
+        "draft_pr20": "65c071bb11faf0f66da92728fc88bd056511554b"
+      },
+      "reread_on": [
+        "target_ref",
+        "runtime",
+        "permissions",
+        "dependency"
+      ]
+    }
+  ]
+}
